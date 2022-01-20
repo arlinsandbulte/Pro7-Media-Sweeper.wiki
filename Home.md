@@ -1,4 +1,4 @@
-# Pro7 Media Sweeper
+# About Pro7 Media Sweeper
 Find and sweep media files that are not being used by ProPresenter7
 
 ## Description:
