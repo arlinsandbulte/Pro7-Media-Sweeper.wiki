@@ -4,6 +4,7 @@ Find and sweep media files that are not being used by ProPresenter7
 ## Description:
 This simple app finds and sweeps out all files of a selected folder that ProPresenter7 is not using. That means, any file not included in any playlist, library presentation document, prop, stage display, or mask of your ProPresenter7 installation.<br/>
 All swept files are moved into a new directory where they can be reviewed, restored, and/or deleted.<br/>
+See a demonstration video here: https://youtu.be/WTpsabYgbTk <br/>
 NOTE!  This app is not supported or endorsed by Renewed Vision, the developers of ProPresenter.  Do not contact Renewed Vision if you have questions or need support for this app.
 
 ## Usage:
